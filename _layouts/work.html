@@ -1,0 +1,46 @@
+---
+layout: default
+---
+<article>
+  <div class="note-head">
+    <div class="wrap narrow">
+      <div class="tag">{{ page.kind | escape }}</div>
+      <h1>{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="sub">{{ page.subtitle }}</p>{% endif %}
+      <div class="note-meta">{% if page.display_date %}{{ page.display_date }}{% else %}{{ page.date | date: "%B %Y" }}{% endif %}{% if page.by %} · {{ page.by }}{% endif %}</div>
+    </div>
+  </div>
+  <div class="wrap narrow prose" style="padding-bottom:28px">
+    {% if page.highlights %}{% assign hn = page.highlights | size %}
+    <div class="glance g{{ hn }}">
+      {% for h in page.highlights %}<div><div class="k">{{ h.l }}</div><div class="v">{{ h.n }}</div></div>{% endfor %}
+    </div>
+    {% endif %}
+    {{ content }}
+  </div>
+  {% if page.pdf %}
+  <div class="wrap docs">
+    <div class="doc-actions">
+      <a class="btn" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Open PDF ↗</a>
+      {% if page.xlsx %}<a class="btn" href="{{ page.xlsx | relative_url }}">Excel model ↓</a>{% endif %}
+    </div>
+    <iframe class="pdf" src="{{ page.pdf | relative_url }}" title="{{ page.title | escape }}" loading="lazy"></iframe>
+    <p class="fallback">If the document does not show here, use Open PDF above.</p>
+  </div>
+  {% endif %}
+  <div class="wrap narrow prose" style="padding-block:0 80px">
+    <a class="back" href="{{ '/#work' | relative_url }}">← All work</a>
+  </div>
+</article>
+<style>
+  .docs{padding-bottom:8px}
+  .doc-actions{display:flex; gap:14px; flex-wrap:wrap; margin:0 0 18px}
+  .btn{font-family:var(--font-head); font-size:12.5px; font-weight:500; letter-spacing:.14em; text-transform:uppercase; text-decoration:none; padding:10px 22px; background:var(--chip); color:var(--chip-ink)}
+  .btn:hover{background:#000}
+  .pdf{display:block; width:100%; height:84vh; min-height:560px; border:1px solid var(--line); background:var(--band)}
+  .fallback{font-size:13px; color:var(--muted); margin:10px 0 0}
+  .glance.g3{grid-template-columns:repeat(3,1fr)}
+  .glance.g2{grid-template-columns:repeat(2,1fr)}
+  .prose .glance + p{margin-top:24px}
+  @media (max-width:560px){ .glance.g3{grid-template-columns:repeat(2,1fr)} .pdf{height:70vh; min-height:420px} }
+</style>
