@@ -83,7 +83,8 @@ permalink: /about/
 
   <h2>Get in touch</h2>
   <p>Feedback on the write-ups is very welcome, whether you agree with them or not. The easiest way to reach me is on LinkedIn.</p>
-  <p><a class="more" href="https://www.linkedin.com/in/jon-snefjell%C3%A5-gr%C3%B8n%C3%A5s-022668221/" target="_blank" rel="noopener">LinkedIn ↗</a></p>
+  {% assign cv_pdf = site.static_files | where: "path", "/assets/work/CV.pdf" %}
+  <p>{% if cv_pdf.size > 0 %}<a class="more" href="{{ '/assets/work/CV.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF) ↓</a> &nbsp;&nbsp; {% endif %}<a class="more" href="https://www.linkedin.com/in/jon-snefjell%C3%A5-gr%C3%B8n%C3%A5s-022668221/" target="_blank" rel="noopener">LinkedIn ↗</a></p>
 
   <a class="back" href="{{ '/' | relative_url }}">← Front page</a>
 </div>
