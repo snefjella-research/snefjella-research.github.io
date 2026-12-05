@@ -15,7 +15,7 @@ pdfs:
     file: /assets/work/MediMedia%20LBO%20-%20Report.pdf
   - label: "Slides"
     file: /assets/work/MediMedia%20Presentation.pdf
-xlsx: /assets/work/MediMedia%206%20-%20Copy.xlsx
+xlsx: /assets/work/MediMedia%20(6)%20-%20Copy.xlsx
 highlights:
   - n: "USD 116.7m"
     l: "Enterprise value (APV)"
