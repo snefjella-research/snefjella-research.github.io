@@ -23,9 +23,9 @@ The discount is political. The 13 September 2026 election gave the opposition bl
 
 - **Thesis point 1:** The acquisition model works: buy small operators cheaply, cut central costs, grow earnings faster than sales.
 - **Thesis point 2:** The political worst case is less likely than the price implies, because the result was close and any government will be weak.
-- **What would make us wrong:** A government with the votes to restrict profits broadly, not only at poorly run schools.
+- **What would make me wrong:** A government with the votes to restrict profits broadly, not only at poorly run schools.
 
-Our base case values the shares at **SEK 55**.
+My base case values the shares at **SEK 55**.
 
 ## Key figures
 
@@ -78,7 +78,7 @@ Three scenarios on 2027/28 EBITA, discounted one year at 12%. Net debt is assume
 | Value per share mid-2027 (SEK) | 26 | 61 | 109 |
 | **Value per share today (SEK)** | **23** | **54** | **97** |
 
-We round the base case to **SEK 55**. The base case uses a multiple close to today's because we expect the political discount to persist. Listed peer AcadeMedia trades at roughly 11x EBIT. Most of the upside sits in the bull case, which requires a government that leaves the sector largely alone.
+I round the base case to **SEK 55**. The base case uses a multiple close to today's because I expect the political discount to persist. Listed peer AcadeMedia trades at roughly 11x EBIT. Most of the upside sits in the bull case, which requires a government that leaves the sector largely alone.
 
 ## Risks
 
