@@ -34,9 +34,9 @@ Cedergrenska runs independent schools in Sweden and grows by buying smaller ones
 - **The business is working.** Sales rose 52% in the first half of 2025/26, mostly through acquisitions, and the company raised its full-year margin forecast to at least 7%.
 - **The discount is political.** A government inquiry has proposed limits on profit distribution from schools. On 13 March the Liberals and the Sweden Democrats agreed to phase out the profit motive in schools, and the shares fell almost 5% that day. The election is on 13 September 2026.
 - **The headline multiple flatters the stock somewhat.** Cedergrenska reports under K3, without lease accounting, while listed peers report under IFRS. The multiples are not directly comparable.
-- **What would make us wrong:** A dividend ban or a hard cap on profits would remove most of the value for shareholders, regardless of how well the schools are run.
+- **What would make me wrong:** A dividend ban or a hard cap on profits would remove most of the value for shareholders, regardless of how well the schools are run.
 
-Our base case values the shares at around **SEK 54**, about 50% above the current price. The range runs from SEK 26 to SEK 86.
+My base case values the shares at around **SEK 54**, about 50% above the current price. The range runs from SEK 26 to SEK 86.
 
 ## Key figures
 
@@ -54,7 +54,7 @@ Our base case values the shares at around **SEK 54**, about 50% above the curren
 | Net debt (net cash) | (38.2) | | 81.1 | |
 | Students and children (period end) | 9,484 | 7,677 | 10,544 | |
 
-The fiscal year runs from July to June. LTM figures are our calculation. Operating cash flow is after changes in working capital.
+The fiscal year runs from July to June. LTM figures are my calculation. Operating cash flow is after changes in working capital.
 
 **Financial targets:** revenue growth of 10–15% over time, organic and through acquisitions; EBITA margin of 6–8%; net debt/EBITDA below 2x; dividends of up to one third of goodwill-adjusted net profit. The forecast for 2025/26 is an EBITA margin of at least 7%, raised from 6% in February.
 
@@ -95,7 +95,7 @@ At SEK 36.20 per share (20 March 2026) and 12.66 million shares, the market valu
 | EV/EBITA (K3) | 4.4x |
 | P/E, goodwill-adjusted | 5.5x |
 
-We value the shares on 2027/28 earnings, discounted back at 12% and including expected dividends. The multiples are deliberately conservative, to reflect the accounting difference to IFRS peers and the political risk.
+I value the shares on 2027/28 earnings, discounted back at 12% and including expected dividends. The multiples are deliberately conservative, to reflect the accounting difference to IFRS peers and the political risk.
 
 | Scenario | Politics | Sales 2027/28 | EBITA margin | EV/EBITA | Value per share (SEK) | vs. today |
 |---|---|---|---|---|---|---|
