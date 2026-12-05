@@ -9,7 +9,7 @@ includes: "Report · Slides · Excel"
 cta: "Open the case"
 permalink: /work/medimedia/
 by: "Group case"
-summary: "A leveraged buyout case from the Applied Valuation course. We value MediMedia with an adjusted present value model and test whether each claimant in the financing earns a fair return. Senior and mezzanine debt do, while the vendor note at a 7% IRR does not. The mezzanine warrants are worth USD 9.16m."
+summary: "A leveraged buyout case from the Applied Valuation course. The report values MediMedia with an adjusted present value model and tests whether each claimant in the financing earns a fair return. Senior and mezzanine debt do, while the vendor note at a 7% IRR does not. The mezzanine warrants are worth USD 9.16m."
 pdfs:
   - label: "Report"
     file: /assets/work/MediMedia%20LBO%20-%20Report.pdf
