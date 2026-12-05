@@ -2,8 +2,8 @@
 layout: work
 published: true
 title: "Operational performance in Nordic private equity buyouts"
-list_title: "Master thesis - Nordic private equity buyouts"
-kind: "Master thesis · BI"
+list_title: "Master thesis - Nordic private equity buyouts - Do buyouts improve operations?"
+kind: "BI Norwegian Business School"
 display_date: "2026"
 includes: "PDF"
 cta: "Read the thesis"
