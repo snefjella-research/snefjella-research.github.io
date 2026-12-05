@@ -1,9 +1,9 @@
 ---
 layout: work
 published: true
-title: "Vintervoll AS: Investment proposal"
-list_title: "Vintervoll - M&A case interview"
-kind: "Case interview · M&A advisory"
+title: "Vintervoll AS: A buy-and-build platform"
+list_title: "M&A case interview - Vintervoll AS - A buy-and-build platform"
+kind: "48-hour case · Buy-side mandate for a PE firm"
 display_date: "Dec 2026"
 includes: "PDF · Excel"
 cta: "View case"
