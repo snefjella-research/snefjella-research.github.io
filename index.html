@@ -31,10 +31,11 @@ layout: default
   <div class="wrap">
     <div class="head"><h2>Most recent work</h2><p>Latest addition</p></div>
     {% assign latest = site.posts | first %}
+    {% capture ltitle %}{% if latest.list_title %}{{ latest.list_title }}{% elsif latest.title contains ': ' %}{% assign tp = latest.title | split: ': ' %}{% assign rest = tp | slice: 1, 9 | join: ': ' %}Equity analysis - {{ tp[0] }} - {{ rest | slice: 0 | upcase }}{{ rest | slice: 1, 300 }}{% else %}Equity analysis - {{ latest.title }}{% endif %}{% endcapture %}
     <article class="case">
       <div class="case-body">
         <div class="tag">{% if latest.kind %}{{ latest.kind | escape }}{% else %}{{ latest.ticker }}{% if latest.sector %} · {{ latest.sector | escape }}{% endif %}{% endif %}</div>
-        <h3><a href="{{ latest.url | relative_url }}">{{ latest.title }}</a></h3>
+        <h3><a href="{{ latest.url | relative_url }}">{{ ltitle | escape }}</a></h3>
         <p>{% if latest.summary %}{{ latest.summary | escape }}{% elsif latest.subtitle %}{{ latest.subtitle }}{% else %}{{ latest.excerpt | strip_html | truncatewords: 50 }}{% endif %}</p>
         <a class="status" href="{{ latest.url | relative_url }}">{{ latest.cta | default: "Read write-up" }}</a>
       </div>
@@ -50,20 +51,9 @@ layout: default
     <div class="cov" role="table" aria-label="All work">
       <div class="row h" role="row"><span role="columnheader">Work</span><span role="columnheader" class="hide-s">Includes</span><span role="columnheader">Date</span></div>
       {% for p in site.posts %}
-      {% assign upd = p.last_updated | default: p.date %}{% assign d1 = p.date | date: "%Y%m%d" %}{% assign d2 = upd | date: "%Y%m%d" %}
-      <div class="row" role="row"><a class="co" role="cell" href="{{ p.url | relative_url }}">{% if p.list_title %}{{ p.list_title | escape }}{% else %}{{ p.title | split: ':' | first }} - Equity analysis{% endif %}</a><span class="dim hide-s" role="cell">{% if p.includes %}{{ p.includes }}{% else %}Write-up{% endif %}</span><span class="dim" role="cell">{% if p.display_date %}{{ p.display_date }}{% else %}{{ p.date | date: "%-d %b %Y" }}{% endif %}{% if d1 != d2 %}<br><span class="upd">Updated {{ upd | date: "%-d %b %Y" }}</span>{% endif %}</span></div>
+      {% assign upd = p.last_updated | default: p.date %}{% assign d1 = p.date | date: "%Y%m%d" %}{% assign d2 = upd | date: "%Y%m%d" %}{% capture ptitle %}{% if p.list_title %}{{ p.list_title }}{% elsif p.title contains ': ' %}{% assign tp = p.title | split: ': ' %}{% assign rest = tp | slice: 1, 9 | join: ': ' %}Equity analysis - {{ tp[0] }} - {{ rest | slice: 0 | upcase }}{{ rest | slice: 1, 300 }}{% else %}Equity analysis - {{ p.title }}{% endif %}{% endcapture %}
+      <div class="row" role="row"><a class="co" role="cell" href="{{ p.url | relative_url }}">{{ ptitle | escape }}</a><span class="dim hide-s" role="cell">{% if p.includes %}{{ p.includes }}{% else %}Write-up{% endif %}</span><span class="dim" role="cell">{% if p.display_date %}{{ p.display_date }}{% else %}{{ p.date | date: "%-d %b %Y" }}{% endif %}{% if d1 != d2 %}<br><span class="upd">Updated {{ upd | date: "%-d %b %Y" }}</span>{% endif %}</span></div>
       {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section id="approach">
-  <div class="wrap">
-    <div class="head"><h2>Approach</h2><p>How each write-up is built</p></div>
-    <div class="three">
-      <div><div class="num">01</div><h3>Business first</h3><p>How the company actually earns money, before any model is opened. Customers, contracts, seasonality and competition.</p></div>
-      <div><div class="num">02</div><h3>Built bottom-up</h3><p>Revenue from order book, win rates and market growth. Earnings checked against cash flow, not taken at face value.</p></div>
-      <div><div class="num">03</div><h3>One thesis</h3><p>Every write-up resolves to the question that decides the stock, tested across a bear, base and bull case.</p></div>
     </div>
   </div>
 </section>
