@@ -28,14 +28,14 @@ permalink: /about/
   <h2>Earlier work</h2>
   <p>Valuation and research work from my studies, published as submitted. Newest first.</p>
   <div class="work">
-{% assign vv_pdf = site.static_files | where: "path", "/assets/work/Vintervoll-Investment-proposal.pdf" %}{% assign vv_xl = site.static_files | where: "path", "/assets/work/Vintervoll-Model.xlsx" %}{% if vv_pdf.size > 0 %}
+{% assign vv_pdf = site.static_files | where: "path", "/assets/work/Vintervoll AS - Investment proposal.pdf" %}{% assign vv_xl = site.static_files | where: "path", "/assets/work/Vintervoll AS - Model.xlsx" %}{% if vv_pdf.size > 0 %}
     <article class="wk">
-      <a class="thumb" style="aspect-ratio:16/9" href="{{ '/assets/work/Vintervoll-Investment-proposal.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Open investment proposal (PDF)"><canvas data-pdf="{{ '/assets/work/Vintervoll-Investment-proposal.pdf' | relative_url }}"></canvas></a>
+      <a class="thumb" style="aspect-ratio:16/9" href="{{ '/assets/work/Vintervoll%20AS%20-%20Investment%20proposal.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Open investment proposal (PDF)"><canvas data-pdf="{{ '/assets/work/Vintervoll%20AS%20-%20Investment%20proposal.pdf' | relative_url }}"></canvas></a>
       <div class="wk-body">
         <div class="tag">Case interview · Private equity · 2026</div>
         <h3>Investment proposal: Vintervoll AS</h3>
         <p>A case solved in 48 hours for a private equity interview. The task was to pitch an acquisition target with an enterprise value of EUR 10m to 50m. I chose a Trøndelag electrical contractor with revenue of NOK 441m and normalised EBITDA of NOK 38.4m. It is valued at 5.5x to 7.0x EBITDA and checked against a DCF at a 10.4% WACC. The proposal is a 70% majority with 2.5x senior debt and a 30% family rollover, and a buy-and-build case returns 2.42x and a 19.4% IRR.</p>
-        <div class="dl"><a href="{{ '/assets/work/Vintervoll-Investment-proposal.pdf' | relative_url }}" target="_blank" rel="noopener">Presentation PDF ↓</a>{% if vv_xl.size > 0 %}<a href="{{ '/assets/work/Vintervoll-Model.xlsx' | relative_url }}">Excel model ↓</a>{% endif %}</div>
+        <div class="dl"><a href="{{ '/assets/work/Vintervoll%20AS%20-%20Investment%20proposal.pdf' | relative_url }}" target="_blank" rel="noopener">Presentation PDF ↓</a>{% if vv_xl.size > 0 %}<a href="{{ '/assets/work/Vintervoll%20AS%20-%20Model.xlsx' | relative_url }}">Excel model ↓</a>{% endif %}</div>
       </div>
     </article>
 {% endif %}
