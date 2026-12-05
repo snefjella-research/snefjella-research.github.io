@@ -2,8 +2,8 @@
 layout: work
 published: true
 title: "Valuation of Selvaag Bolig ASA"
-list_title: "Selvaag Bolig - Course valuation paper"
-kind: "Course paper · Financial Analysis and Valuation · BI"
+list_title: "Course paper - Selvaag Bolig ASA - Valuation with EVA and dividend discount models"
+kind: "Financial Analysis and Valuation · BI"
 display_date: "2022"
 includes: "PDF · Excel"
 cta: "Read the paper"
