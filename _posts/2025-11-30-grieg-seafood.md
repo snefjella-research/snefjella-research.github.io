@@ -2,8 +2,8 @@
 layout: work
 published: true
 title: "Grieg Seafood: built on efficiency, led by stability"
-list_title: "Grieg Seafood - CFA Research Challenge"
-kind: "CFA Institute Research Challenge"
+list_title: "CFA Research Challenge - Grieg Seafood - Built on efficiency, led by stability"
+kind: "Team equity research report · Buy recommendation"
 display_date: "2025"
 includes: "PDF · Excel"
 cta: "Read the report"
