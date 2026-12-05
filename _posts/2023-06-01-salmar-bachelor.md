@@ -2,8 +2,8 @@
 layout: work
 published: true
 title: "Valuation of SalMar ASA"
-list_title: "SalMar - Bachelor thesis valuation"
-kind: "Bachelor thesis · BI Bergen · In Norwegian"
+list_title: "Bachelor thesis - SalMar ASA - Fundamental valuation with DCF and Monte Carlo"
+kind: "BI Bergen · In Norwegian"
 display_date: "2023"
 includes: "PDF · Excel"
 cta: "Read the thesis"
