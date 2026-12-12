@@ -23,6 +23,6 @@ highlights:
     l: "WACC"
 ---
 
-Fundamental valuation of the salmon farmer as of 31 December 2021, using a DCF at a 7.07% WACC, peer multiples and a Monte Carlo simulation.
+A valuation of the salmon farmer as of 31 December 2021, using a DCF at a 7.07% WACC, peer multiples and a Monte Carlo simulation.
 
-Fair value is NOK 512 per share against a market price of NOK 607, a 16% downside. The thesis is written in Norwegian. The full thesis is below, and the Excel model can be downloaded.
+Fair value is NOK 512 per share against a market price of NOK 607, which is 16% lower. The thesis is written in Norwegian. The full thesis is below, and the Excel model can be downloaded.
