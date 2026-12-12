@@ -9,7 +9,7 @@ includes: "PDF"
 cta: "Read the thesis"
 permalink: /work/master-thesis/
 by: "With Kristian Gjestrud · Supervisor: Janis Berzins"
-summary: "Do PE buyouts improve how Nordic companies operate? 226 buyouts from 1999 to 2023, tested with matched difference-in-differences. Revenue grows faster after a buyout, margins fall, and add-on platforms grow without the margin hit."
+summary: "Do PE buyouts improve how Nordic companies operate? The thesis looks at 226 buyouts from 1999 to 2023 and compares them with similar companies that were not bought. Revenue grows faster after a buyout, but margins fall. Platforms that grow through add-on acquisitions grow without the margin drop."
 pdf: /assets/work/MASTER%20(Ny%20fix)%20(1).pdf
 highlights:
   - n: "226"
@@ -20,6 +20,6 @@ highlights:
     l: "Method"
 ---
 
-Do PE buyouts improve how Nordic companies operate? The thesis studies 226 buyouts from 1999 to 2023, tested with matched difference-in-differences.
+Do PE buyouts improve how Nordic companies operate? The thesis looks at 226 buyouts from 1999 to 2023 and compares them with similar companies that were not bought (a matched difference-in-differences test).
 
-Revenue grows faster after a buyout and margins fall. Add-on platforms grow without the margin hit. The full thesis is below.
+Revenue grows faster after a buyout, but margins fall. Platforms that grow through add-on acquisitions grow without the margin drop. The full thesis is below.
