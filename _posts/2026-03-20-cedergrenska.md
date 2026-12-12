@@ -2,7 +2,7 @@
 layout: note
 published: true
 title: "Cedergrenska: a cheap compounder with a political price tag"
-subtitle: "The school group keeps delivering. Six months before the Swedish election, the share price is set less by the next report than by the next government."
+subtitle: "The school group keeps delivering. Six months before the Swedish election, the share price depends less on the next report than on the next government."
 ticker: CEDER
 sector: Independent schools
 share_price: "36.20"
@@ -29,12 +29,12 @@ glance:
 
 ## Summary
 
-Cedergrenska runs independent schools in Sweden and grows by buying smaller ones. The operating record is strong, the balance sheet is light and the two co-founders own 31% of the shares. After falling from SEK 42 at the end of February to SEK 36, the shares trade at around 4.4x EV/EBITA.
+Cedergrenska runs independent schools in Sweden and grows by buying smaller ones. The track record is strong, the balance sheet is light and the two co-founders own 31% of the shares. The shares fell from SEK 42 at the end of February to SEK 36, and now trade at about 4.4x EV/EBITA.
 
-- **The business is working.** Sales rose 52% in the first half of 2025/26, mostly through acquisitions, and the company raised its full-year margin forecast to at least 7%.
-- **The discount is political.** A government inquiry has proposed limits on profit distribution from schools. On 13 March the Liberals and the Sweden Democrats agreed to phase out the profit motive in schools, and the shares fell almost 5% that day. The election is on 13 September 2026.
-- **The headline multiple flatters the stock somewhat.** Cedergrenska reports under K3, without lease accounting, while listed peers report under IFRS. The multiples are not directly comparable.
-- **What would make me wrong:** A dividend ban or a hard cap on profits would remove most of the value for shareholders, regardless of how well the schools are run.
+- **The business is working.** Sales rose 52% in the first half of 2025/26, mostly through acquisitions, and the company raised its margin forecast for the full year to at least 7%.
+- **The discount is political.** A government inquiry has proposed limits on how much profit schools can pay out. On 13 March the Liberals and the Sweden Democrats agreed to phase out the profit motive in schools, and the shares fell almost 5% that day. The election is on 13 September 2026.
+- **The low multiple looks better than it is.** Cedergrenska reports under K3, without lease accounting, while its listed peers report under IFRS. The multiples cannot be compared directly.
+- **What would make me wrong:** a ban on dividends or a hard cap on profits would remove most of the value for shareholders, however well the schools are run.
 
 My base case values the shares at around **SEK 54**, about 50% above the current price. The range runs from SEK 26 to SEK 86.
 
@@ -56,46 +56,46 @@ My base case values the shares at around **SEK 54**, about 50% above the current
 
 The fiscal year runs from July to June. LTM figures are my calculation. Operating cash flow is after changes in working capital.
 
-**Financial targets:** revenue growth of 10–15% over time, organic and through acquisitions; EBITA margin of 6–8%; net debt/EBITDA below 2x; dividends of up to one third of goodwill-adjusted net profit. The forecast for 2025/26 is an EBITA margin of at least 7%, raised from 6% in February.
+**The company's own targets:** revenue growth of 10 to 15% over time, both organic and from acquisitions, an EBITA margin of 6 to 8%, net debt below 2x EBITDA, and dividends of up to one third of goodwill-adjusted net profit. For 2025/26 the forecast is an EBITA margin of at least 7%, raised from 6% in February.
 
 ## How Cedergrenska makes money
 
-Swedish municipalities pay a fixed amount per pupil (*skolpeng*) to every school, public or independent. An independent school earns a profit if it delivers education for less than that amount. Scale matters: shared administration, purchasing, IT and teacher training spread across many schools lower the cost per pupil.
+Swedish municipalities pay a fixed amount per pupil (*skolpeng*) to every school, public or independent. An independent school makes a profit if it can teach for less than that amount. Size helps, because shared administration, purchasing, IT and teacher training are spread over many schools, which lowers the cost per pupil.
 
-Cedergrenska runs preschools, compulsory schools, upper secondary schools (*gymnasium*) and adult education. Upper secondary is the largest part, with about 6,250 of its 10,500 students. About 16% of compulsory school pupils and 32% of upper secondary students attend independent schools, so Cedergrenska's share of the market is still small.
+Cedergrenska runs preschools, compulsory schools, upper secondary schools (*gymnasium*) and adult education. Upper secondary is the biggest part, with about 6,250 of its 10,500 students. About 16% of compulsory school pupils and 32% of upper secondary students go to independent schools, so Cedergrenska's share of the market is still small.
 
-The growth model is acquisitive. The company buys single schools or small school groups and lifts their margins by moving them onto the group platform: shared administration, purchasing and support functions. Recent deals include Aprendere Skolor, Skärgårdsgymnasiet in Norrtälje and, from 1 December 2025, Christinaskolan and Christinagymnasiet on Lidingö, with about SEK 90m of annual sales. Management expects the new rules to hit smaller operators hardest and to speed up consolidation, which would give Cedergrenska more to buy.
+The company grows by buying. It buys single schools or small school groups and lifts their margins by moving them onto the group's shared platform for administration, purchasing and support. Recent deals include Aprendere Skolor, Skärgårdsgymnasiet in Norrtälje and, from 1 December 2025, Christinaskolan and Christinagymnasiet on Lidingö, with about SEK 90m of sales a year. Management expects the new rules to hit small operators hardest and to speed up consolidation, which would give Cedergrenska more to buy.
 
 ## Earnings quality
 
-Two accounting points matter for anyone comparing Cedergrenska with other listed school groups.
+Two accounting points matter if you compare Cedergrenska with other listed school groups.
 
-**Goodwill amortisation.** Under K3, goodwill from acquisitions is written off every year. In the first half of 2025/26 that cost SEK 32m, more than twice reported net income of SEK 14m. The goodwill-adjusted figures add it back, which is the right way to judge the cash the business produces.
+**Goodwill amortisation.** Under K3, goodwill from acquisitions is written off every year. In the first half of 2025/26 that cost SEK 32m, more than twice the reported net income of SEK 14m. The goodwill-adjusted figures add it back, which is the better way to see the cash the business makes.
 
-**Leases.** K3 treats school buildings as an ordinary rent expense within EBITA. AcadeMedia and other IFRS reporters put those rent contracts on the balance sheet as lease liabilities, which raises both their EBITDA and their net debt. A K3 EV/EBITA of about 4–5x therefore cannot be compared directly with peers' IFRS multiples. Part of the apparent discount is accounting. The rest is political risk.
+**Leases.** K3 treats school buildings as ordinary rent, inside EBITA. AcadeMedia and other IFRS reporters put those rent contracts on the balance sheet as lease debt, which raises both their EBITDA and their net debt. A K3 EV/EBITA of about 4 to 5x can therefore not be compared directly with the IFRS multiples of peers. Part of the discount is accounting, and the rest is political risk.
 
-Cash conversion is solid. LTM operating cash flow was 76% of EBITDA, although the second quarter was flattered by working capital timing. Capital spending is low, at SEK 18m over the last twelve months.
+Cash conversion is good. Operating cash flow over the last twelve months was 76% of EBITDA, although the second quarter was helped by the timing of working capital. Investments are low, at SEK 18m over the last twelve months.
 
 ## The political question
 
-This is the variable that decides the stock.
+This is what decides the stock.
 
-- **April 2025:** A government inquiry proposed bans on profit distribution in four cases: for five years after a new school opens, after a major change of ownership, after established quality failures, and while a school receives state grants to raise quality. A bill is expected in 2026.
-- **13 March 2026:** The Liberals and the Sweden Democrats agreed to phase out the profit motive in schools. AcadeMedia fell 3.6%, and Cedergrenska fell from SEK 39.20 to SEK 37.40.
-- **13 September 2026:** The general election. The Social Democrats have long wanted to stop profit extraction from schools.
+- **April 2025:** a government inquiry proposed bans on profit payouts in four cases: for five years after a new school opens, after a major change of ownership, after proven quality failures, and while a school receives state grants to improve quality. A bill is expected in 2026.
+- **13 March 2026:** the Liberals and the Sweden Democrats agreed to phase out the profit motive in schools. AcadeMedia fell 3.6%, and Cedergrenska fell from SEK 39.20 to SEK 37.40.
+- **13 September 2026:** the general election. The Social Democrats have long wanted to stop profit extraction from schools.
 
-The outcomes range from the inquiry's proposals becoming law, through a cap on dividends or profit for new and acquired schools, to a full ban on profit extraction. Each one changes what a shareholder can get out of the business, even if the schools themselves run exactly as before. A distribution ban after changes of ownership would also matter directly for an acquisitive model.
+The possible outcomes run from the inquiry's proposals becoming law, to a cap on dividends or profit for new and acquired schools, to a full ban on taking profit out. Each one changes what a shareholder can get out of the business, even if the schools run exactly as before. A payout ban after a change of ownership would also hit a company that grows by acquisitions.
 
 ## Valuation
 
-At SEK 36.20 per share (20 March 2026) and 12.66 million shares, the market value is about SEK 460m. With net debt of SEK 81m, the enterprise value is about SEK 540m.
+At SEK 36.20 a share (20 March 2026) and 12.66 million shares, the market value is about SEK 460m. With net debt of SEK 81m, the enterprise value is about SEK 540m.
 
 | Multiple | LTM Dec 2025 |
 |---|---|
 | EV/EBITA (K3) | 4.4x |
 | P/E, goodwill-adjusted | 5.5x |
 
-I value the shares on 2027/28 earnings, discounted back at 12% and including expected dividends. The multiples are deliberately conservative, to reflect the accounting difference to IFRS peers and the political risk.
+I value the shares on 2027/28 earnings, discounted back at 12% and including expected dividends. I use cautious multiples on purpose, to allow for the accounting difference to IFRS peers and for the political risk.
 
 | Scenario | Politics | Sales 2027/28 | EBITA margin | EV/EBITA | Value per share (SEK) | vs. today |
 |---|---|---|---|---|---|---|
@@ -103,26 +103,26 @@ I value the shares on 2027/28 earnings, discounted back at 12% and including exp
 | Base | Stricter rules, slower M&A | SEK 1.85bn | 7.5% | 6.5x | 54 | +50% |
 | Bull | Political risk fades, M&A continues | SEK 2.0bn | 8.0% | 9x | 86 | +138% |
 
-The asymmetry is the point. In the base case the stock is cheap for a business growing at double digits with this level of cash flow. In the bear case, the operating business is unchanged but its value to shareholders falls sharply.
+The point is how uneven the outcomes are. In the base case the stock is cheap for a business that grows by double digits and makes this much cash. In the bear case the schools are unchanged, but their value to shareholders falls sharply.
 
 ## Risks
 
-- **Profit extraction ban:** the main risk. It would hit dividends and the logic of the acquisition model.
-- **Regulatory cost:** new quality and reporting rules add administrative cost and could squeeze margins at the low end of the 6–8% target.
-- **Acquisition execution:** buying schools at good prices and integrating them is the growth engine. A poorly priced deal or a school with quality problems could damage both numbers and reputation.
-- **Demographics:** smaller cohorts of children will reduce demand for preschool and compulsory school places in parts of Sweden over the coming decade.
-- **Key people:** the two co-founders, Niklas Pålsson and Håkan Söderström, own 31% between them. A change in their involvement would matter.
+- **A ban on taking profit out:** the main risk. It would hit dividends and the whole logic of growing by acquisitions.
+- **Cost of new rules:** new quality and reporting rules add administration and could push margins to the low end of the 6 to 8% target.
+- **Acquisitions:** buying schools at good prices and fitting them in is the growth engine. A deal at too high a price, or a school with quality problems, could hurt both the numbers and the reputation.
+- **Demographics:** smaller groups of children will reduce demand for preschool and compulsory school places in parts of Sweden over the next ten years.
+- **Key people:** the two co-founders, Niklas Pålsson and Håkan Söderström, own 31% together. A change in their role would matter.
 
 ## Catalysts
 
 - **The September 2026 election** and the school policy of the next government.
-- **Q3 2025/26 report (May 2026):** whether the margin holds above 7% with new acquisitions.
-- **Move to Nasdaq Stockholm's Main Market:** planned, which could widen the shareholder base.
-- **Further acquisitions**, if smaller operators sell out under the new rules.
+- **Q3 2025/26 report (May 2026):** whether the margin stays above 7% with the new acquisitions.
+- **Move to Nasdaq Stockholm's Main Market:** this is planned and could widen the shareholder base.
+- **More acquisitions,** if small operators sell under the new rules.
 
 ## Conclusion
 
-Cedergrenska is a well-run business priced as if it might not be allowed to keep its profits. That is a real risk, not an irrational one. For an investor willing to carry the political outcome, the starting valuation leaves room for good returns in most scenarios. The case is best sized as a position that can survive the bear outcome.
+Cedergrenska is a well-run business priced as if it might not be allowed to keep its profits. That is a real risk and not an irrational one. For an investor who can live with the political outcome, the starting price leaves room for good returns in most scenarios. The position should be sized so that it can survive the bear case.
 
 ---
 
@@ -131,7 +131,7 @@ Cedergrenska is a well-run business priced as if it might not be allowed to keep
 **Sources**
 
 - Cedergrenska, Year-end report 2024/25 (28 August 2025)
-- Cedergrenska, Interim report October–December 2025 (February 2026)
+- Cedergrenska, Interim report October to December 2025 (February 2026)
 - Altinget, "Skolkoncerner faller på börsen efter L och SD:s uppgörelse" (16 March 2026)
 - Cedergrenska, "Huvudägarna genomför mindre aktieförsäljning för att bredda ägarbasen" (24 November 2025)
 - Realtid, "Regeringen föreslår femårigt vinstförbud för nya friskolor" (5 April 2025)
