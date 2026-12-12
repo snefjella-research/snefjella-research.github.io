@@ -21,6 +21,6 @@ highlights:
     l: "Valuation models"
 ---
 
-Strategic and accounting analysis of the Oslo housing developer, with reformulated statements, ROIC and growth analysis, and a valuation using EVA and dividend discount models.
+A strategic and accounting analysis of the Oslo housing developer, with cleaned-up financial statements, return on capital, growth analysis, and a valuation using EVA and dividend discount models.
 
 Buy recommendation with a target of NOK 69.76. The full paper is below, and the Excel model can be downloaded.
