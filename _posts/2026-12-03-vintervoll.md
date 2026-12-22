@@ -26,4 +26,4 @@ A case solved in 48 hours for an M&A boutique interview. The task was a buy-side
 
 I chose a Trøndelag electrical contractor with revenue of NOK 441m and normalised EBITDA of NOK 38.4m. It is valued at 5.5x to 7.0x EBITDA and checked against a DCF at a 10.4% WACC.
 
-The proposal is a 70% majority with 2.5x senior debt and a 30% family rollover. A buy-and-build case returns 2.42x and a 19.4% IRR. The presentation is below, and the Excel model behind it can be downloaded.
+The proposal is a 70% majority with 2.5x senior debt and a 30% family rollover. A buy-and-build case returns 2.42x and a 19.4% IRR. Cost synergies of about NOK 6m a year are kept out of the bid as extra upside. They would add 3 to 4 points of IRR, up to 22.7% in the platform case. The presentation is below, and the Excel model behind it can be downloaded.
