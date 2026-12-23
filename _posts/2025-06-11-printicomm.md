@@ -1,31 +1,31 @@
 ---
 layout: work
 published: true
-title: "Printicomm and Digitech: Bridging a valuation gap"
-list_title: "Earnout case - Printicomm and Digitech - Bridging a USD 10m valuation gap"
+title: "Printicomm og Digitech: Å bygge bro over et verdsettelsesgap"
+list_title: "Earnout-case - Printicomm og Digitech - Å bygge bro over et gap på 10 millioner dollar"
 kind: "Applied Valuation · BI"
-display_date: "Jun 2025"
-includes: "Report"
-cta: "Open the case"
+display_date: "juni 2025"
+includes: "Rapport"
+cta: "Åpne casen"
 permalink: /work/printicomm/
-by: "Group case"
-summary: "An earnout case from the Applied Valuation course. Printicomm values the target Digitech at about USD 30m, while the owner asks for USD 40m. The report tests earnout payouts with simulations and recommends a five-year earnout with a minimum and a maximum."
+by: "Gruppecase"
+summary: "En earnout-case fra faget Applied Valuation. Printicomm verdsetter Digitech til rundt 30 millioner dollar, mens eieren ber om 40 millioner. Rapporten tester earnout-utbetalinger med simuleringer og anbefaler en femårig earnout med et minimum og et maksimum."
 pdfs:
-  - label: "Report"
+  - label: "Rapport"
     file: /assets/work/Printicomm%20-%20Case%20pdf.pdf
 highlights:
-  - n: "USD 30.3m / 40.3m"
-    l: "DCF value, buyer / seller"
-  - n: "USD 20m"
-    l: "Upfront payment, five-year earnout"
-  - n: "USD 2m / 50m"
-    l: "Minimum per year / maximum in total"
-  - n: "10,000"
-    l: "Simulation runs"
+  - n: "30,3 / 40,3 mill. USD"
+    l: "DCF-verdi, kjøper / selger"
+  - n: "20 mill. USD"
+    l: "Betaling ved kjøp, femårig earnout"
+  - n: "2 / 50 mill. USD"
+    l: "Minimum per år / maksimum totalt"
+  - n: "10 000"
+    l: "Simuleringer"
 ---
 
-An earnout case from the Applied Valuation course in June 2025. Printicomm wants to buy Digitech, but the two sides disagree on the price. Printicomm's DCF gives about USD 30m. The owner's more optimistic growth assumptions give about USD 40m.
+En earnout-case fra faget Applied Valuation i juni 2025. Printicomm vil kjøpe Digitech, men partene er uenige om prisen. Printicomms DCF gir rundt 30 millioner dollar. Eierens mer optimistiske vekstforutsetninger gir rundt 40 millioner dollar.
 
-The report suggests two earnout deals. With a five-year earnout, Printicomm pays USD 20m upfront and the founders stay involved for longer. With a three-year earnout, it pays USD 28m upfront and the targets are lower. Simulations with 10,000 runs test the payouts from both sides' point of view.
+Rapporten foreslår to earnout-avtaler. Med en femårig earnout betaler Printicomm 20 millioner dollar ved kjøpet, og grunnleggerne blir med lenger. Med en treårig earnout betaler det 28 millioner dollar ved kjøpet, og målene er lavere. Simuleringer med 10 000 kjøringer tester utbetalingene sett fra begge sider.
 
-The recommendation is a five-year earnout with a minimum of USD 2m a year and a maximum of USD 50m in total. It limits Printicomm's downside and still lets Digitech's management share in the upside. The case text is not published here. The report is below.
+Anbefalingen er en femårig earnout med et minimum på 2 millioner dollar i året og et maksimum på 50 millioner dollar totalt. Den begrenser Printicomms nedside og lar likevel Digitechs ledelse få del i oppsiden. Selve case-teksten er ikke publisert her. Rapporten ligger under.
