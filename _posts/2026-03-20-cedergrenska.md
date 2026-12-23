@@ -1,139 +1,139 @@
 ---
 layout: note
 published: true
-title: "Cedergrenska: a cheap compounder with a political price tag"
-subtitle: "The school group keeps delivering. Six months before the Swedish election, the share price depends less on the next report than on the next government."
+title: "Cedergrenska: en billig compounder med en politisk prislapp"
+subtitle: "Skolekonsernet leverer fortsatt. Seks måneder før det svenske valget avhenger aksjekursen mindre av neste rapport enn av neste regjering."
 ticker: CEDER
-sector: Independent schools
+sector: Friskoler
 share_price: "36.20"
 fair_value: "54"
 last_updated: 2026-03-20
 glance:
-  - label: Share price
-    value: SEK 36.20
-  - label: Fair value (base)
+  - label: Aksjekurs
+    value: SEK 36,20
+  - label: Verdi per aksje (basis)
     value: SEK 54
-  - label: Upside
-    value: "+50%"
+  - label: Oppside
+    value: "+50 %"
   - label: Bear / bull
     value: SEK 26 / 86
-  - label: Market cap
-    value: SEK 460m
-  - label: EV
-    value: SEK 540m
-  - label: EV/EBITA LTM (K3)
-    value: 4.4x
-  - label: Next event
-    value: Election, 13 Sep
+  - label: Børsverdi
+    value: SEK 460 mill.
+  - label: Selskapsverdi
+    value: SEK 540 mill.
+  - label: EV/EBITA siste 12 mnd. (K3)
+    value: 4,4x
+  - label: Neste hendelse
+    value: Valg, 13. sep.
 ---
 
-## Summary
+## Sammendrag
 
-Cedergrenska runs independent schools in Sweden and grows by buying smaller ones. The track record is strong, the balance sheet is light and the two co-founders own 31% of the shares. The shares fell from SEK 42 at the end of February to SEK 36, and now trade at about 4.4x EV/EBITA.
+Cedergrenska driver friskoler i Sverige og vokser ved å kjøpe mindre skoler. Resultatene er sterke, balansen er lett og de to grunnleggerne eier 31 % av aksjene. Aksjen falt fra SEK 42 i slutten av februar til SEK 36, og handles nå til rundt 4,4x EV/EBITA.
 
-- **The business is working.** Sales rose 52% in the first half of 2025/26, mostly through acquisitions, and the company raised its margin forecast for the full year to at least 7%.
-- **The discount is political.** A government inquiry has proposed limits on how much profit schools can pay out. On 13 March the Liberals and the Sweden Democrats agreed to phase out the profit motive in schools, and the shares fell almost 5% that day. The election is on 13 September 2026.
-- **The low multiple looks better than it is.** Cedergrenska reports under K3, without lease accounting, while its listed peers report under IFRS. The multiples cannot be compared directly.
-- **What would make me wrong:** a ban on dividends or a hard cap on profits would remove most of the value for shareholders, however well the schools are run.
+- **Virksomheten fungerer.** Salget økte 52 % i første halvår av 2025/26, mest gjennom oppkjøp, og selskapet hevet marginprognosen for hele året til minst 7 %.
+- **Rabatten er politisk.** En statlig utredning har foreslått begrensninger på hvor mye overskudd skoler kan dele ut. 13. mars ble Liberalerna og Sverigedemokraterna enige om å avvikle profittmotivet i skolen, og aksjen falt nesten 5 % samme dag. Valget er 13. september 2026.
+- **Den lave multippelen ser bedre ut enn den er.** Cedergrenska rapporterer etter K3, uten leasingregnskap, mens børsnoterte konkurrenter rapporterer etter IFRS. Multiplene kan ikke sammenlignes direkte.
+- **Det som ville gjøre at jeg tar feil:** et forbud mot utbytte eller et hardt tak på overskudd ville fjernet det meste av verdien for aksjonærene, uansett hvor godt skolene drives.
 
-My base case values the shares at around **SEK 54**, about 50% above the current price. The range runs from SEK 26 to SEK 86.
+Basiscaset mitt verdsetter aksjene til rundt **SEK 54**, om lag 50 % over dagens kurs. Spennet går fra SEK 26 til SEK 86.
 
-## Key figures
+## Nøkkeltall
 
-| SEK m | 2024/25 | H1 2024/25 | H1 2025/26 | LTM Dec 2025 |
+| SEK mill. | 2024/25 | H1 2024/25 | H1 2025/26 | 12 mnd. til des. 2025 |
 |---|---|---|---|---|
-| Net sales | 1,232.6 | 503.5 | 767.3 | 1,496.4 |
-| Growth | 35.8% | 19.3% | 52.4% | |
-| EBITDA | 105.3 | 36.6 | 68.4 | 137.1 |
-| EBITA | 94.2 | 31.6 | 60.5 | 123.1 |
-| EBITA margin | 7.6% | 6.3% | 7.9% | 8.2% |
-| Goodwill amortisation | -50.3 | -22.1 | -32.4 | |
-| Net income, goodwill-adjusted | 71.7 | 23.4 | 46.0 | 94.3 |
-| EPS, goodwill-adjusted (SEK) | 5.04 | 2.02 | 3.60 | 6.62 |
-| Operating cash flow | 81.7 | 22.8 | 45.0 | 103.9 |
-| Net debt (net cash) | (38.2) | | 81.1 | |
-| Students and children (period end) | 9,484 | 7,677 | 10,544 | |
+| Netto omsetning | 1 232,6 | 503,5 | 767,3 | 1 496,4 |
+| Vekst | 35,8 % | 19,3 % | 52,4 % | |
+| EBITDA | 105,3 | 36,6 | 68,4 | 137,1 |
+| EBITA | 94,2 | 31,6 | 60,5 | 123,1 |
+| EBITA-margin | 7,6 % | 6,3 % | 7,9 % | 8,2 % |
+| Goodwillavskrivning | -50,3 | -22,1 | -32,4 | |
+| Nettoresultat, justert for goodwill | 71,7 | 23,4 | 46,0 | 94,3 |
+| Resultat per aksje, justert for goodwill (SEK) | 5,04 | 2,02 | 3,60 | 6,62 |
+| Operasjonell kontantstrøm | 81,7 | 22,8 | 45,0 | 103,9 |
+| Netto gjeld (netto kontanter) | (38,2) | | 81,1 | |
+| Elever og barn (ved periodeslutt) | 9 484 | 7 677 | 10 544 | |
 
-The fiscal year runs from July to June. LTM figures are my calculation. Operating cash flow is after changes in working capital.
+Regnskapsåret går fra juli til juni. Tallene for siste 12 måneder er mine egne beregninger. Operasjonell kontantstrøm er etter endringer i arbeidskapital.
 
-**The company's own targets:** revenue growth of 10 to 15% over time, both organic and from acquisitions, an EBITA margin of 6 to 8%, net debt below 2x EBITDA, and dividends of up to one third of goodwill-adjusted net profit. For 2025/26 the forecast is an EBITA margin of at least 7%, raised from 6% in February.
+**Selskapets egne mål:** omsetningsvekst på 10 til 15 % over tid, både organisk og fra oppkjøp, en EBITA-margin på 6 til 8 %, netto gjeld under 2x EBITDA, og utbytte på inntil en tredjedel av nettoresultatet justert for goodwill. For 2025/26 er prognosen en EBITA-margin på minst 7 %, hevet fra 6 % i februar.
 
-## How Cedergrenska makes money
+## Slik tjener Cedergrenska penger
 
-Swedish municipalities pay a fixed amount per pupil (*skolpeng*) to every school, public or independent. An independent school makes a profit if it can teach for less than that amount. Size helps, because shared administration, purchasing, IT and teacher training are spread over many schools, which lowers the cost per pupil.
+Svenske kommuner betaler et fast beløp per elev (*skolpeng*) til alle skoler, offentlige og private. En friskole tjener penger hvis den kan undervise for mindre enn dette beløpet. Størrelse hjelper, fordi felles administrasjon, innkjøp, IT og lærerutdanning fordeles på mange skoler, og det senker kostnaden per elev.
 
-Cedergrenska runs preschools, compulsory schools, upper secondary schools (*gymnasium*) and adult education. Upper secondary is the biggest part, with about 6,250 of its 10,500 students. About 16% of compulsory school pupils and 32% of upper secondary students go to independent schools, so Cedergrenska's share of the market is still small.
+Cedergrenska driver barnehager, grunnskoler, videregående skoler (*gymnasium*) og voksenopplæring. Videregående er den største delen, med rundt 6 250 av de 10 500 elevene. Rundt 16 % av grunnskoleelevene og 32 % av elevene på videregående går på friskoler, så Cedergrenskas andel av markedet er fortsatt liten.
 
-The company grows by buying. It buys single schools or small school groups and lifts their margins by moving them onto the group's shared platform for administration, purchasing and support. Recent deals include Aprendere Skolor, Skärgårdsgymnasiet in Norrtälje and, from 1 December 2025, Christinaskolan and Christinagymnasiet on Lidingö, with about SEK 90m of sales a year. Management expects the new rules to hit small operators hardest and to speed up consolidation, which would give Cedergrenska more to buy.
+Selskapet vokser ved å kjøpe. Det kjøper enkeltskoler eller små skolegrupper og løfter marginene deres ved å flytte dem over på konsernets felles plattform for administrasjon, innkjøp og støttefunksjoner. Nylige kjøp er Aprendere Skolor, Skärgårdsgymnasiet i Norrtälje og, fra 1. desember 2025, Christinaskolan og Christinagymnasiet på Lidingö, med rundt SEK 90 mill. i salg i året. Ledelsen venter at de nye reglene vil ramme små aktører hardest og skynde på konsolideringen, noe som ville gitt Cedergrenska mer å kjøpe.
 
-## Earnings quality
+## Resultatkvalitet
 
-Two accounting points matter if you compare Cedergrenska with other listed school groups.
+To regnskapspunkter er viktige hvis du sammenligner Cedergrenska med andre børsnoterte skolekonsern.
 
-**Goodwill amortisation.** Under K3, goodwill from acquisitions is written off every year. In the first half of 2025/26 that cost SEK 32m, more than twice the reported net income of SEK 14m. The goodwill-adjusted figures add it back, which is the better way to see the cash the business makes.
+**Goodwillavskrivning.** Etter K3 skrives goodwill fra oppkjøp ned hvert år. I første halvår 2025/26 kostet det SEK 32 mill., mer enn dobbelt så mye som det rapporterte nettoresultatet på SEK 14 mill. De goodwilljusterte tallene legger det tilbake, og det er den beste måten å se kontantene virksomheten lager på.
 
-**Leases.** K3 treats school buildings as ordinary rent, inside EBITA. AcadeMedia and other IFRS reporters put those rent contracts on the balance sheet as lease debt, which raises both their EBITDA and their net debt. A K3 EV/EBITA of about 4 to 5x can therefore not be compared directly with the IFRS multiples of peers. Part of the discount is accounting, and the rest is political risk.
+**Leasing.** K3 behandler skolebygg som vanlig husleie, innenfor EBITA. AcadeMedia og andre IFRS-rapportører tar disse leiekontraktene inn på balansen som leasinggjeld, og det hever både EBITDA og netto gjeld. En K3 EV/EBITA på rundt 4 til 5x kan derfor ikke sammenlignes direkte med IFRS-multiplene til konkurrentene. Deler av rabatten er regnskap, og resten er politisk risiko.
 
-Cash conversion is good. Operating cash flow over the last twelve months was 76% of EBITDA, although the second quarter was helped by the timing of working capital. Investments are low, at SEK 18m over the last twelve months.
+Kontantomregningen er god. Operasjonell kontantstrøm de siste 12 månedene var 76 % av EBITDA, selv om andre kvartal ble hjulpet av timingen på arbeidskapital. Investeringene er lave, på SEK 18 mill. de siste 12 månedene.
 
-## The political question
+## Det politiske spørsmålet
 
-This is what decides the stock.
+Dette er det som avgjør aksjen.
 
-- **April 2025:** a government inquiry proposed bans on profit payouts in four cases: for five years after a new school opens, after a major change of ownership, after proven quality failures, and while a school receives state grants to improve quality. A bill is expected in 2026.
-- **13 March 2026:** the Liberals and the Sweden Democrats agreed to phase out the profit motive in schools. AcadeMedia fell 3.6%, and Cedergrenska fell from SEK 39.20 to SEK 37.40.
-- **13 September 2026:** the general election. The Social Democrats have long wanted to stop profit extraction from schools.
+- **April 2025:** en statlig utredning foreslo forbud mot utbytte i fire tilfeller: i fem år etter at en ny skole åpner, etter et stort eierskifte, etter påviste kvalitetssvikt, og mens en skole får statlig tilskudd for å bedre kvaliteten. Et lovforslag ventes i 2026.
+- **13. mars 2026:** Liberalerna og Sverigedemokraterna ble enige om å avvikle profittmotivet i skolen. AcadeMedia falt 3,6 %, og Cedergrenska falt fra SEK 39,20 til SEK 37,40.
+- **13. september 2026:** riksdagsvalget. Socialdemokraterna har lenge ønsket å stoppe at overskudd tas ut av skolene.
 
-The possible outcomes run from the inquiry's proposals becoming law, to a cap on dividends or profit for new and acquired schools, to a full ban on taking profit out. Each one changes what a shareholder can get out of the business, even if the schools run exactly as before. A payout ban after a change of ownership would also hit a company that grows by acquisitions.
+Mulige utfall går fra at utredningens forslag blir lov, via et tak på utbytte eller overskudd for nye og kjøpte skoler, til et fullt forbud mot å ta ut overskudd. Hvert av dem endrer hva en aksjonær kan få ut av virksomheten, selv om skolene drives akkurat som før. Et utbytteforbud etter eierskifte ville også ramme et selskap som vokser gjennom oppkjøp.
 
-## Valuation
+## Verdsettelse
 
-At SEK 36.20 a share (20 March 2026) and 12.66 million shares, the market value is about SEK 460m. With net debt of SEK 81m, the enterprise value is about SEK 540m.
+Til SEK 36,20 per aksje (20. mars 2026) og 12,66 millioner aksjer er børsverdien rundt SEK 460 mill. Med netto gjeld på SEK 81 mill. er selskapsverdien rundt SEK 540 mill.
 
-| Multiple | LTM Dec 2025 |
+| Multippel | 12 mnd. til des. 2025 |
 |---|---|
-| EV/EBITA (K3) | 4.4x |
-| P/E, goodwill-adjusted | 5.5x |
+| EV/EBITA (K3) | 4,4x |
+| P/E, justert for goodwill | 5,5x |
 
-I value the shares on 2027/28 earnings, discounted back at 12% and including expected dividends. I use cautious multiples on purpose, to allow for the accounting difference to IFRS peers and for the political risk.
+Jeg verdsetter aksjene på inntjeningen i 2027/28, diskontert tilbake med 12 % og inkludert forventede utbytter. Jeg bruker forsiktige multipler med vilje, for å ta høyde for regnskapsforskjellen til IFRS-konkurrentene og for den politiske risikoen.
 
-| Scenario | Politics | Sales 2027/28 | EBITA margin | EV/EBITA | Value per share (SEK) | vs. today |
+| Scenario | Politikk | Salg 2027/28 | EBITA-margin | EV/EBITA | Verdi per aksje (SEK) | mot i dag |
 |---|---|---|---|---|---|---|
-| Bear | Dividend ban or hard profit cap, M&A stops | SEK 1.75bn | 7.0% | 4x | 26 | -27% |
-| Base | Stricter rules, slower M&A | SEK 1.85bn | 7.5% | 6.5x | 54 | +50% |
-| Bull | Political risk fades, M&A continues | SEK 2.0bn | 8.0% | 9x | 86 | +138% |
+| Bear | Utbytteforbud eller hardt overskuddstak, oppkjøp stopper | SEK 1,75 mrd. | 7,0 % | 4x | 26 | -27 % |
+| Basis | Strengere regler, tregere oppkjøp | SEK 1,85 mrd. | 7,5 % | 6,5x | 54 | +50 % |
+| Bull | Politisk risiko avtar, oppkjøp fortsetter | SEK 2,0 mrd. | 8,0 % | 9x | 86 | +138 % |
 
-The point is how uneven the outcomes are. In the base case the stock is cheap for a business that grows by double digits and makes this much cash. In the bear case the schools are unchanged, but their value to shareholders falls sharply.
+Poenget er hvor skjevt utfallene er. I basiscaset er aksjen billig for en virksomhet som vokser med tosifrede tall og lager så mye kontanter. I bear-caset er skolene uendret, men verdien for aksjonærene faller kraftig.
 
-## Risks
+## Risiko
 
-- **A ban on taking profit out:** the main risk. It would hit dividends and the whole logic of growing by acquisitions.
-- **Cost of new rules:** new quality and reporting rules add administration and could push margins to the low end of the 6 to 8% target.
-- **Acquisitions:** buying schools at good prices and fitting them in is the growth engine. A deal at too high a price, or a school with quality problems, could hurt both the numbers and the reputation.
-- **Demographics:** smaller groups of children will reduce demand for preschool and compulsory school places in parts of Sweden over the next ten years.
-- **Key people:** the two co-founders, Niklas Pålsson and Håkan Söderström, own 31% together. A change in their role would matter.
+- **Forbud mot å ta ut overskudd:** hovedrisikoen. Det ville ramme utbytte og hele logikken i å vokse gjennom oppkjøp.
+- **Kostnad ved nye regler:** nye krav til kvalitet og rapportering gir mer administrasjon og kan presse marginene ned mot den lave enden av målet på 6 til 8 %.
+- **Oppkjøp:** å kjøpe skoler til gode priser og få dem inn i konsernet er vekstmotoren. Et kjøp til for høy pris, eller en skole med kvalitetsproblemer, kan skade både tallene og omdømmet.
+- **Demografi:** mindre barnekull vil redusere etterspørselen etter barnehage- og grunnskoleplasser i deler av Sverige de neste ti årene.
+- **Nøkkelpersoner:** de to grunnleggerne, Niklas Pålsson og Håkan Söderström, eier 31 % til sammen. En endring i rollen deres ville bety noe.
 
-## Catalysts
+## Katalysatorer
 
-- **The September 2026 election** and the school policy of the next government.
-- **Q3 2025/26 report (May 2026):** whether the margin stays above 7% with the new acquisitions.
-- **Move to Nasdaq Stockholm's Main Market:** this is planned and could widen the shareholder base.
-- **More acquisitions,** if small operators sell under the new rules.
+- **Valget i september 2026** og skolepolitikken til den neste regjeringen.
+- **Q3-rapporten for 2025/26 (mai 2026):** om marginen holder seg over 7 % med de nye oppkjøpene.
+- **Flytting til hovedlisten på Nasdaq Stockholm:** dette er planlagt og kan utvide aksjonærbasen.
+- **Flere oppkjøp,** hvis små aktører selger under de nye reglene.
 
-## Conclusion
+## Konklusjon
 
-Cedergrenska is a well-run business priced as if it might not be allowed to keep its profits. That is a real risk and not an irrational one. For an investor who can live with the political outcome, the starting price leaves room for good returns in most scenarios. The position should be sized so that it can survive the bear case.
+Cedergrenska er en veldrevet virksomhet som er priset som om den kanskje ikke får beholde overskuddet. Det er en reell risiko og ikke en irrasjonell en. For en investor som kan leve med det politiske utfallet, gir startprisen rom for god avkastning i de fleste scenarioer. Posisjonen bør dimensjoneres slik at den tåler bear-caset.
 
 ---
 
-*This write-up is published in a personal capacity and is not investment advice.*
+*Denne analysen er publisert i privat egenskap og er ikke investeringsråd.*
 
-**Sources**
+**Kilder**
 
-- Cedergrenska, Year-end report 2024/25 (28 August 2025)
-- Cedergrenska, Interim report October to December 2025 (February 2026)
-- Altinget, "Skolkoncerner faller på börsen efter L och SD:s uppgörelse" (16 March 2026)
-- Cedergrenska, "Huvudägarna genomför mindre aktieförsäljning för att bredda ägarbasen" (24 November 2025)
-- Realtid, "Regeringen föreslår femårigt vinstförbud för nya friskolor" (5 April 2025)
+- Cedergrenska, årsrapport 2024/25 (28. august 2025)
+- Cedergrenska, delårsrapport oktober til desember 2025 (februar 2026)
+- Altinget, "Skolkoncerner faller på börsen efter L och SD:s uppgörelse" (16. mars 2026)
+- Cedergrenska, "Huvudägarna genomför mindre aktieförsäljning för att bredda ägarbasen" (24. november 2025)
+- Realtid, "Regeringen föreslår femårigt vinstförbud för nya friskolor" (5. april 2025)
 - Almega Utbildning, Fakta om friskolor (2025)
-- Share price: stockanalysis.com (20 March 2026)
+- Aksjekurs: stockanalysis.com (20. mars 2026)
