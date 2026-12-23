@@ -1,34 +1,34 @@
 ---
 layout: work
 published: true
-title: "MediMedia: Fair returns in a leveraged buyout"
-list_title: "LBO case - MediMedia - Fair returns across a four-tranche financing"
+title: "MediMedia: Rimelig avkastning i et gjeldsfinansiert oppkjøp"
+list_title: "LBO-case - MediMedia - Rimelig avkastning gjennom fire finansieringslag"
 kind: "Applied Valuation · BI"
-display_date: "Jun 2025"
-includes: "Report · Slides · Excel"
-cta: "Open the case"
+display_date: "juni 2025"
+includes: "Rapport · Slides · Excel"
+cta: "Åpne casen"
 permalink: /work/medimedia/
-by: "Group case"
-summary: "A leveraged buyout case from the Applied Valuation course. The report values MediMedia and checks whether everyone who funds the deal earns a fair return. Senior and mezzanine debt do, but the vendor note at a 7% IRR does not. The mezzanine warrants are worth USD 9.16m."
+by: "Gruppecase"
+summary: "Et gjeldsfinansiert oppkjøp (LBO) fra faget Applied Valuation. Rapporten verdsetter MediMedia og sjekker om alle som finansierer oppkjøpet får en rimelig avkastning. Seniorgjeld og mezzaningjeld får det, men selgerobligasjonen med 7 % IRR gjør det ikke. Mezzanine-warrantene er verdt 9,16 millioner dollar."
 pdfs:
-  - label: "Report"
+  - label: "Rapport"
     file: /assets/work/MediMedia%20LBO%20-%20Report.pdf
   - label: "Slides"
     file: /assets/work/MediMedia%20Presentation.pdf
 xlsx: /assets/work/MediMedia%20(6)%20-%20Copy.xlsx
 highlights:
-  - n: "USD 116.7m"
-    l: "Enterprise value (APV)"
-  - n: "USD 61.1m"
-    l: "Equity value"
-  - n: "10.57%"
-    l: "Average cost of debt"
-  - n: "USD 9.16m"
-    l: "Mezzanine warrant value"
+  - n: "116,7 mill. USD"
+    l: "Selskapsverdi (APV)"
+  - n: "61,1 mill. USD"
+    l: "Egenkapitalverdi"
+  - n: "10,57 %"
+    l: "Gjennomsnittlig gjeldskostnad"
+  - n: "9,16 mill. USD"
+    l: "Verdi av mezzanine-warrants"
 ---
 
-A leveraged buyout case from the Applied Valuation course in June 2025. The question is whether the proposed financing pays every investor a fair return and still leaves the equity holders with a good one.
+Et gjeldsfinansiert oppkjøp (LBO) fra faget Applied Valuation i juni 2025. Spørsmålet er om den foreslåtte finansieringen gir alle investorene en rimelig avkastning og samtidig gir egenkapitaleierne en god avkastning.
 
-The report values MediMedia with an adjusted present value (APV) model. That gives an enterprise value of USD 116.7m and an equity value of USD 61.1m, with a 13.28% unlevered cost of equity. The financing is 16% equity and four layers of debt, at an average cost of debt of 10.57%.
+Rapporten verdsetter MediMedia med en justert nåverdimodell (APV). Det gir en selskapsverdi på 116,7 millioner dollar og en egenkapitalverdi på 61,1 millioner dollar, med 13,28 % egenkapitalkostnad uten gjeld. Finansieringen er 16 % egenkapital og fire lag med gjeld, med en gjennomsnittlig gjeldskostnad på 10,57 %.
 
-Senior debt and mezzanine debt earn competitive returns. The vendor note returns only 7% and should be changed. The mezzanine warrants are worth USD 9.16m, which lifts the mezzanine IRR well above the usual 20 to 30%. A comparison with four listed peers gives a market value of USD 288m in 1994. The case text is not published here. The report, the slides and the Excel model are below.
+Seniorgjeld og mezzaningjeld gir en konkurransedyktig avkastning. Selgerobligasjonen gir bare 7 % og bør endres. Mezzanine-warrantene er verdt 9,16 millioner dollar, som løfter mezzanine-IRR godt over det vanlige nivået på 20 til 30 %. En sammenligning med fire børsnoterte konkurrenter gir en markedsverdi på 288 millioner dollar i 1994. Selve case-teksten er ikke publisert her. Rapporten, slidene og Excel-modellen ligger under.
