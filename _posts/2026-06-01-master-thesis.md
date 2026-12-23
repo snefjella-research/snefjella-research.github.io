@@ -1,25 +1,25 @@
 ---
 layout: work
 published: true
-title: "Operational performance in Nordic private equity buyouts"
-list_title: "Master thesis - Nordic private equity buyouts - Do buyouts improve operations?"
-kind: "BI Norwegian Business School"
+title: "Operasjonell utvikling i nordiske oppkjøp med private equity"
+list_title: "Masteroppgave - Nordiske PE-oppkjøp - Forbedrer oppkjøp driften?"
+kind: "Handelshøyskolen BI"
 display_date: "2026"
 includes: "PDF"
-cta: "Read the thesis"
+cta: "Les oppgaven"
 permalink: /work/master-thesis/
-by: "With Kristian Gjestrud · Supervisor: Janis Berzins"
-summary: "Do PE buyouts improve how Nordic companies operate? The thesis looks at 226 buyouts from 1999 to 2023 and compares them with similar companies that were not bought. Revenue grows faster after a buyout, but margins fall. Platforms that grow through add-on acquisitions grow without the margin drop."
+by: "Sammen med Kristian Gjestrud · Veileder: Janis Berzins"
+summary: "Forbedrer PE-oppkjøp driften i nordiske selskaper? Oppgaven ser på 226 oppkjøp fra 1999 til 2023 og sammenligner dem med lignende selskaper som ikke ble kjøpt. Omsetningen vokser raskere etter et oppkjøp, men marginene faller. Plattformer som vokser gjennom tilleggsoppkjøp vokser uten fallet i margin."
 pdf: /assets/work/MASTER%20(Ny%20fix)%20(1).pdf
 highlights:
   - n: "226"
-    l: "Nordic buyouts studied"
-  - n: "1999 to 2023"
-    l: "Sample period"
+    l: "Nordiske oppkjøp"
+  - n: "1999 til 2023"
+    l: "Periode"
   - n: "Matched DiD"
-    l: "Method"
+    l: "Metode"
 ---
 
-Do PE buyouts improve how Nordic companies operate? The thesis looks at 226 buyouts from 1999 to 2023 and compares them with similar companies that were not bought (a matched difference-in-differences test).
+Forbedrer PE-oppkjøp driften i nordiske selskaper? Oppgaven ser på 226 oppkjøp fra 1999 til 2023 og sammenligner dem med lignende selskaper som ikke ble kjøpt (en matched difference-in-differences-test).
 
-Revenue grows faster after a buyout, but margins fall. Platforms that grow through add-on acquisitions grow without the margin drop. The full thesis is below.
+Omsetningen vokser raskere etter et oppkjøp, men marginene faller. Plattformer som vokser gjennom tilleggsoppkjøp vokser uten fallet i margin. Hele oppgaven ligger under.
