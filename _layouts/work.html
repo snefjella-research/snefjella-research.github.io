@@ -7,7 +7,7 @@ layout: default
       <div class="tag">{{ page.kind | escape }}</div>
       <h1>{{ page.title }}</h1>
       {% if page.subtitle %}<p class="sub">{{ page.subtitle }}</p>{% endif %}
-      <div class="note-meta">{% if page.display_date %}{{ page.display_date }}{% else %}{{ page.date | date: "%B %Y" }}{% endif %}{% if page.by %} · {{ page.by }}{% endif %}</div>
+      <div class="note-meta">{% if page.display_date %}{{ page.display_date }}{% else %}{% include dato.html d=page.date mode="my" %}{% endif %}{% if page.by %} · {{ page.by }}{% endif %}</div>
     </div>
   </div>
   <div class="wrap narrow prose" style="padding-bottom:28px">
@@ -21,8 +21,8 @@ layout: default
   {% if page.pdfs or page.pdf %}
   <div class="wrap docs">
     <div class="doc-actions">
-      {% if page.pdfs %}{% for d in page.pdfs %}<a class="btn" href="{{ d.file | relative_url }}" target="_blank" rel="noopener">{{ d.label }} ↗</a>{% endfor %}{% else %}<a class="btn" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Open PDF ↗</a>{% endif %}
-      {% if page.xlsx %}<a class="btn" href="{{ page.xlsx | relative_url }}">Excel model ↓</a>{% endif %}
+      {% if page.pdfs %}{% for d in page.pdfs %}<a class="btn" href="{{ d.file | relative_url }}" target="_blank" rel="noopener">{{ d.label }} ↗</a>{% endfor %}{% else %}<a class="btn" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Åpne PDF ↗</a>{% endif %}
+      {% if page.xlsx %}<a class="btn" href="{{ page.xlsx | relative_url }}">Excel-modell ↓</a>{% endif %}
     </div>
     {% if page.pdfs %}{% for d in page.pdfs %}
     <h2 class="dochead">{{ d.label }}</h2>
@@ -30,11 +30,11 @@ layout: default
     {% endfor %}{% else %}
     <iframe class="pdf" src="{{ page.pdf | relative_url }}" title="{{ page.title | escape }}" loading="lazy"></iframe>
     {% endif %}
-    <p class="fallback">If a document does not show here, use the buttons above.</p>
+    <p class="fallback">Hvis et dokument ikke vises her, bruk knappene over.</p>
   </div>
   {% endif %}
   <div class="wrap narrow prose" style="padding-block:0 80px">
-    <a class="back" href="{{ '/#work' | relative_url }}">← All work</a>
+    <a class="back" href="{{ '/#work' | relative_url }}">← Alt arbeid</a>
   </div>
 </article>
 <style>
