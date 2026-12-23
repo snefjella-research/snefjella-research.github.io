@@ -1,35 +1,35 @@
 ---
 layout: default
-title: About
+title: Om meg
 permalink: /about/
 ---
 <!-- ABOUT PAGE. Edit the text freely. To add earlier work, upload the file to assets/work/ and copy one <article class="wk"> block below. -->
 
 <div class="note-head">
   <div class="wrap narrow">
-    <div class="tag">About</div>
-    <h1>Why this site exists</h1>
+    <div class="tag">Om meg</div>
+    <h1>Hvorfor denne siden finnes</h1>
   </div>
 </div>
 
 <div class="wrap narrow prose">
-  <p>I became interested in valuation and financial analysis during my studies. With part-time jobs alongside the degree, I never made time for equity research of my own, even though I had wanted to for a long time.</p>
-  <p>In interviews I have more than once been told that I lack a demonstrable interest in equities. Fair enough. So I decided to make the time, and this site is the result.</p>
-  <p>I am a finance MSc candidate at BI Norwegian Business School. My background is in deal sourcing, financial modelling, accounting and audit.</p>
+  <p>Jeg ble interessert i verdsettelse og finansiell analyse under studiene. Med deltidsjobber ved siden av graden fikk jeg aldri tid til egen aksjeanalyse, selv om jeg lenge hadde ønsket det.</p>
+  <p>I intervjuer har jeg flere ganger fått høre at jeg mangler en synlig interesse for aksjer. Greit nok. Så jeg bestemte meg for å lage tid, og denne siden er resultatet.</p>
+  <p>Jeg tar en mastergrad i finans ved Handelshøyskolen BI. Bakgrunnen min er innen å finne oppkjøpskandidater, finansiell modellering, regnskap og revisjon.</p>
 
-  <h2>What you will find here</h2>
+  <h2>Hva du finner her</h2>
   <ul>
-    <li><strong>My work</strong> from my studies and from interviews: theses, course papers and case work, each one open to read in full.</li>
-    <li><strong>Equity write-ups</strong> on listed companies, added when I find the time.</li>
-    <li><strong>The spreadsheets</strong> behind the work, so the numbers can be checked and reused.</li>
+    <li><strong>Arbeidet mitt</strong> fra studiene og fra intervjuer: oppgaver, semesteroppgaver og casearbeid, alt åpent og lesbart i sin helhet.</li>
+    <li><strong>Aksjeanalyser</strong> av børsnoterte selskaper, lagt til når jeg finner tid.</li>
+    <li><strong>Regnearkene</strong> bak arbeidet, slik at tallene kan sjekkes og gjenbrukes.</li>
   </ul>
-  <p>If any of it makes the path a little easier for someone earlier in their studies, even better.</p>
-  <p><a class="more" href="{{ '/#work' | relative_url }}">See all my work →</a></p>
+  <p>Hvis noe av dette gjør veien litt enklere for noen som er tidligere i studiet, er det bare bra.</p>
+  <p><a class="more" href="{{ '/#work' | relative_url }}">Se alt arbeidet mitt →</a></p>
 
-  <h2>Get in touch</h2>
-  <p>Feedback on the write-ups is very welcome, whether you agree with them or not. The easiest way to reach me is on LinkedIn.</p>
+  <h2>Ta kontakt</h2>
+  <p>Tilbakemeldinger på analysene er veldig velkomne, enten du er enig eller ikke. Det enkleste er å nå meg på LinkedIn.</p>
   {% assign cv_pdf = site.static_files | where: "path", "/assets/work/CV.pdf" %}
   <p>{% if cv_pdf.size > 0 %}<a class="more" href="{{ '/assets/work/CV.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF) ↓</a> &nbsp;&nbsp; {% endif %}<a class="more" href="https://www.linkedin.com/in/jon-snefjell%C3%A5-gr%C3%B8n%C3%A5s-022668221/" target="_blank" rel="noopener">LinkedIn ↗</a></p>
 
-  <a class="back" href="{{ '/' | relative_url }}">← Front page</a>
+  <a class="back" href="{{ '/' | relative_url }}">← Forsiden</a>
 </div>
