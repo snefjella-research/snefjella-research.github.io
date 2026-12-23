@@ -1,8 +1,8 @@
 ---
 layout: work
 published: true
-title: "Vintervoll AS: en plattform for oppkjøp"
-list_title: "M&A-caseintervju - Vintervoll AS - En plattform for oppkjøp"
+title: "Vintervoll AS: en plattform for buy-and-build"
+list_title: "M&A-caseintervju - Vintervoll AS - En plattform for buy-and-build"
 kind: "48-timers case · Kjøpsmandat for et PE-selskap"
 display_date: "des. 2026"
 includes: "PDF · Excel"
