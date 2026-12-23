@@ -1,26 +1,26 @@
 ---
 layout: work
 published: true
-title: "Valuation of Selvaag Bolig ASA"
-list_title: "Course paper - Selvaag Bolig ASA - Valuation with EVA and dividend discount models"
+title: "Verdsettelse av Selvaag Bolig ASA"
+list_title: "Semesteroppgave - Selvaag Bolig ASA - Verdsettelse med EVA og utbyttemodeller"
 kind: "Financial Analysis and Valuation · BI"
 display_date: "2022"
 includes: "PDF · Excel"
-cta: "Read the paper"
+cta: "Les oppgaven"
 permalink: /work/selvaag-bolig/
-by: "Group paper"
-summary: "Strategic and accounting analysis of the Oslo housing developer, reformulated statements, ROIC and growth analysis, and a valuation using EVA and dividend discount models. Buy recommendation with a target of NOK 69.76."
+by: "Gruppeoppgave"
+summary: "Strategisk og regnskapsmessig analyse av boligutvikleren i Oslo, med omarbeidede regnskaper, avkastning på kapital og vekstanalyse, og en verdsettelse med EVA og utbyttemodeller. Kjøpsanbefaling med kursmål på 69,76 kroner."
 pdf: /assets/work/Valuation-of-Selvaag-Bolig-ASA-complete.pdf
 xlsx: /assets/work/SELVAAG-AKSEL-.xlsx
 highlights:
-  - n: "Buy"
-    l: "Recommendation"
-  - n: "NOK 69.76"
-    l: "Target price"
-  - n: "EVA and DDM"
-    l: "Valuation models"
+  - n: "Kjøp"
+    l: "Anbefaling"
+  - n: "NOK 69,76"
+    l: "Kursmål"
+  - n: "EVA og DDM"
+    l: "Verdsettelsesmodeller"
 ---
 
-A strategic and accounting analysis of the Oslo housing developer, with cleaned-up financial statements, return on capital, growth analysis, and a valuation using EVA and dividend discount models.
+En strategisk og regnskapsmessig analyse av boligutvikleren i Oslo, med omarbeidede regnskaper, avkastning på kapital, vekstanalyse og en verdsettelse med EVA og utbyttemodeller.
 
-Buy recommendation with a target of NOK 69.76. The full paper is below, and the Excel model can be downloaded.
+Kjøpsanbefaling med kursmål på 69,76 kroner. Hele oppgaven ligger under, og Excel-modellen kan lastes ned.
