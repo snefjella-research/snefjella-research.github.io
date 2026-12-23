@@ -29,7 +29,7 @@ layout: default
 
 <section id="work">
   <div class="wrap">
-    <div class="head"><h2>Siste arbeid</h2><p>Siste tilskudd</p></div>
+    <div class="head"><h2>Siste arbeid</h2><p>Det nyeste</p></div>
     {% assign latest = site.posts | first %}
     {% capture ltitle %}{% if latest.list_title %}{{ latest.list_title }}{% elsif latest.title contains ': ' %}{% assign tp = latest.title | split: ': ' %}{% assign rest = tp | slice: 1, 9 | join: ': ' %}Aksjeanalyse - {{ tp[0] }} - {{ rest | slice: 0 | upcase }}{{ rest | slice: 1, 300 }}{% else %}Aksjeanalyse - {{ latest.title }}{% endif %}{% endcapture %}
     <article class="case">
@@ -40,7 +40,7 @@ layout: default
         <a class="status" href="{{ latest.url | relative_url }}">{{ latest.cta | default: "Les analysen" }}</a>
       </div>
       <aside class="case-side">
-        <div class="meta"><b>{% if latest.ticker %}{{ latest.ticker }}{% else %}Hele dokumentet{% endif %}</b><br>{% if latest.includes %}{{ latest.includes }}{% else %}Analyse{% endif %} · {% if latest.display_date %}{{ latest.display_date }}{% else %}{% include dato.html d=latest.date %}{% endif %}</div>
+        <div class="meta"><b>{% if latest.ticker %}{{ latest.ticker }}{% else %}Hele teksten{% endif %}</b><br>{% if latest.includes %}{{ latest.includes }}{% else %}Analyse{% endif %} · {% if latest.display_date %}{{ latest.display_date }}{% else %}{% include dato.html d=latest.date %}{% endif %}</div>
         <div class="kv">
           {% if latest.highlights %}{% for h in latest.highlights limit: 3 %}<div><div class="n">{{ h.n }}</div><div class="l">{{ h.l }}</div></div>{% endfor %}{% elsif latest.glance %}{% for g in latest.glance limit: 3 %}<div><div class="n">{{ g.value }}</div><div class="l">{{ g.label }}</div></div>{% endfor %}{% endif %}
         </div>
