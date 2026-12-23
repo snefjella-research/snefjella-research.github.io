@@ -9,7 +9,7 @@ layout: default
       {% if page.subtitle %}<p class="sub">{{ page.subtitle }}</p>{% endif %}
       {% assign updated = page.last_updated | default: page.date %}
       <div class="note-meta">
-        Published {{ page.date | date: "%-d %B %Y" }}{% assign d1 = page.date | date: "%Y%m%d" %}{% assign d2 = updated | date: "%Y%m%d" %}{% if d1 != d2 %} · Updated {{ updated | date: "%-d %B %Y" }}{% endif %}
+        Publisert {% include dato.html d=page.date %}{% assign d1 = page.date | date: "%Y%m%d" %}{% assign d2 = updated | date: "%Y%m%d" %}{% if d1 != d2 %} · Oppdatert {% include dato.html d=updated %}{% endif %}
       </div>
     </div>
   </div>
@@ -20,6 +20,6 @@ layout: default
     </div>
     {% endif %}
     {{ content }}
-    <a class="back" href="{{ '/#work' | relative_url }}">← All work</a>
+    <a class="back" href="{{ '/#work' | relative_url }}">← Alt arbeid</a>
   </div>
 </article>
