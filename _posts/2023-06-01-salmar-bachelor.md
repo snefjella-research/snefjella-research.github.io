@@ -1,28 +1,28 @@
 ---
 layout: work
 published: true
-title: "Valuation of SalMar ASA"
-list_title: "Bachelor thesis - SalMar ASA - Fundamental valuation with DCF and Monte Carlo"
-kind: "BI Bergen · In Norwegian"
+title: "Verdsettelse av SalMar ASA"
+list_title: "Bacheloroppgave - SalMar ASA - Fundamental verdsettelse med DCF og Monte Carlo"
+kind: "BI Bergen"
 display_date: "2023"
 includes: "PDF · Excel"
-cta: "Read the thesis"
+cta: "Les oppgaven"
 permalink: /work/salmar-bachelor/
-by: "Group thesis"
-summary: "Fundamental valuation of the salmon farmer as of 31 December 2021: DCF at a 7.07% WACC, peer multiples and a Monte Carlo simulation. Fair value NOK 512 per share against a market price of NOK 607, a 16% downside."
+by: "Gruppeoppgave"
+summary: "Fundamental verdsettelse av lakseoppdretteren per 31. desember 2021: DCF med 7,07 % WACC, multipler fra konkurrenter og en Monte Carlo-simulering. Virkelig verdi 512 kroner per aksje mot en markedspris på 607 kroner, som er 16 % lavere."
 pdf: /assets/work/Bacheloroppgave%20endelig%20versjon.pdf
 xlsx: /assets/work/SalMar-17.xlsx
 highlights:
   - n: "NOK 512"
-    l: "Fair value per share"
+    l: "Verdi per aksje"
   - n: "NOK 607"
-    l: "Market price"
-  - n: "-16%"
-    l: "Implied downside"
-  - n: "7.07%"
+    l: "Markedspris"
+  - n: "-16 %"
+    l: "Implisitt nedside"
+  - n: "7,07 %"
     l: "WACC"
 ---
 
-A valuation of the salmon farmer as of 31 December 2021, using a DCF at a 7.07% WACC, peer multiples and a Monte Carlo simulation.
+En verdsettelse av lakseoppdretteren per 31. desember 2021, med DCF med 7,07 % WACC, multipler fra konkurrenter og en Monte Carlo-simulering.
 
-Fair value is NOK 512 per share against a market price of NOK 607, which is 16% lower. The thesis is written in Norwegian. The full thesis is below, and the Excel model can be downloaded.
+Virkelig verdi er 512 kroner per aksje mot en markedspris på 607 kroner, som er 16 % lavere. Oppgaven er skrevet på norsk. Hele oppgaven ligger under, og Excel-modellen kan lastes ned.
