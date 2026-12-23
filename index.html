@@ -14,45 +14,45 @@ layout: default
     <polygon fill="#3B3E41" points="0,392 220,360 420,385 640,355 860,388 1080,362 1280,386 1440,368 1440,420 0,420"/>
   </svg>
   <div class="wrap">
-    <h1>Valuation, financial modelling and transactions</h1>
-    <a class="chip" href="#work">See my work</a>
+    <h1>Verdsettelse, finansiell modellering og transaksjoner</h1>
+    <a class="chip" href="#work">Se arbeidet mitt</a>
   </div>
 </div>
 
 <section>
   <div class="wrap narrow">
-    <div class="head"><h2 class="wm"><b>Snefjellå</b><span>Research</span></h2><p>Valuation · Modelling · Transactions</p></div>
-    <p class="intro">A collection of my work in valuation, financial modelling and transactions. It brings together equity research, case work, theses and course papers, each one open to read in full.</p>
-    <p class="intro">Where there is a model behind the work, the Excel file can be downloaded. Equity write-ups are added when I find the time, so that part of the list grows slowly.</p>
+    <div class="head"><h2 class="wm"><b>Snefjellå</b><span>Research</span></h2><p>Verdsettelse · Modellering · Transaksjoner</p></div>
+    <p class="intro">En samling av arbeidet mitt innen verdsettelse, finansiell modellering og transaksjoner. Her ligger aksjeanalyser, casearbeid, masteroppgaven, bacheloroppgaven og semesteroppgaver, og alt kan leses i sin helhet.</p>
+    <p class="intro">Der det finnes en modell bak arbeidet, kan Excel-filen lastes ned. Aksjeanalyser legger jeg til når jeg har tid, så den delen av listen vokser sakte.</p>
   </div>
 </section>
 
 <section id="work">
   <div class="wrap">
-    <div class="head"><h2>Most recent work</h2><p>Latest addition</p></div>
+    <div class="head"><h2>Siste arbeid</h2><p>Siste tilskudd</p></div>
     {% assign latest = site.posts | first %}
-    {% capture ltitle %}{% if latest.list_title %}{{ latest.list_title }}{% elsif latest.title contains ': ' %}{% assign tp = latest.title | split: ': ' %}{% assign rest = tp | slice: 1, 9 | join: ': ' %}Equity analysis - {{ tp[0] }} - {{ rest | slice: 0 | upcase }}{{ rest | slice: 1, 300 }}{% else %}Equity analysis - {{ latest.title }}{% endif %}{% endcapture %}
+    {% capture ltitle %}{% if latest.list_title %}{{ latest.list_title }}{% elsif latest.title contains ': ' %}{% assign tp = latest.title | split: ': ' %}{% assign rest = tp | slice: 1, 9 | join: ': ' %}Aksjeanalyse - {{ tp[0] }} - {{ rest | slice: 0 | upcase }}{{ rest | slice: 1, 300 }}{% else %}Aksjeanalyse - {{ latest.title }}{% endif %}{% endcapture %}
     <article class="case">
       <div class="case-body">
         <div class="tag">{% if latest.kind %}{{ latest.kind | escape }}{% else %}{{ latest.ticker }}{% if latest.sector %} · {{ latest.sector | escape }}{% endif %}{% endif %}</div>
         <h3><a href="{{ latest.url | relative_url }}">{{ ltitle | escape }}</a></h3>
         <p>{% if latest.summary %}{{ latest.summary | escape }}{% elsif latest.subtitle %}{{ latest.subtitle }}{% else %}{{ latest.excerpt | strip_html | truncatewords: 50 }}{% endif %}</p>
-        <a class="status" href="{{ latest.url | relative_url }}">{{ latest.cta | default: "Read write-up" }}</a>
+        <a class="status" href="{{ latest.url | relative_url }}">{{ latest.cta | default: "Les analysen" }}</a>
       </div>
       <aside class="case-side">
-        <div class="meta"><b>{% if latest.ticker %}{{ latest.ticker }}{% else %}Full document{% endif %}</b><br>{% if latest.includes %}{{ latest.includes }}{% else %}Write-up{% endif %} · {% if latest.display_date %}{{ latest.display_date }}{% else %}{{ latest.date | date: "%-d %B %Y" }}{% endif %}</div>
+        <div class="meta"><b>{% if latest.ticker %}{{ latest.ticker }}{% else %}Hele dokumentet{% endif %}</b><br>{% if latest.includes %}{{ latest.includes }}{% else %}Analyse{% endif %} · {% if latest.display_date %}{{ latest.display_date }}{% else %}{% include dato.html d=latest.date %}{% endif %}</div>
         <div class="kv">
           {% if latest.highlights %}{% for h in latest.highlights limit: 3 %}<div><div class="n">{{ h.n }}</div><div class="l">{{ h.l }}</div></div>{% endfor %}{% elsif latest.glance %}{% for g in latest.glance limit: 3 %}<div><div class="n">{{ g.value }}</div><div class="l">{{ g.label }}</div></div>{% endfor %}{% endif %}
         </div>
       </aside>
     </article>
 
-    <div class="head" style="margin-top:76px"><h2>All work</h2><p>Newest first</p></div>
-    <div class="cov" role="table" aria-label="All work">
-      <div class="row h" role="row"><span role="columnheader">Work</span><span role="columnheader" class="hide-s">Includes</span><span role="columnheader">Date</span></div>
+    <div class="head" style="margin-top:76px"><h2>Alt arbeid</h2><p>Nyeste først</p></div>
+    <div class="cov" role="table" aria-label="Alt arbeid">
+      <div class="row h" role="row"><span role="columnheader">Arbeid</span><span role="columnheader" class="hide-s">Inneholder</span><span role="columnheader">Dato</span></div>
       {% for p in site.posts %}
-      {% assign upd = p.last_updated | default: p.date %}{% assign d1 = p.date | date: "%Y%m%d" %}{% assign d2 = upd | date: "%Y%m%d" %}{% capture ptitle %}{% if p.list_title %}{{ p.list_title }}{% elsif p.title contains ': ' %}{% assign tp = p.title | split: ': ' %}{% assign rest = tp | slice: 1, 9 | join: ': ' %}Equity analysis - {{ tp[0] }} - {{ rest | slice: 0 | upcase }}{{ rest | slice: 1, 300 }}{% else %}Equity analysis - {{ p.title }}{% endif %}{% endcapture %}
-      <div class="row" role="row"><a class="co" role="cell" href="{{ p.url | relative_url }}">{{ ptitle | escape }}</a><span class="dim hide-s" role="cell">{% if p.includes %}{{ p.includes }}{% else %}Write-up{% endif %}</span><span class="dim" role="cell">{% if p.display_date %}{{ p.display_date }}{% else %}{{ p.date | date: "%-d %b %Y" }}{% endif %}{% if d1 != d2 %}<br><span class="upd">Updated {{ upd | date: "%-d %b %Y" }}</span>{% endif %}</span></div>
+      {% assign upd = p.last_updated | default: p.date %}{% assign d1 = p.date | date: "%Y%m%d" %}{% assign d2 = upd | date: "%Y%m%d" %}{% capture ptitle %}{% if p.list_title %}{{ p.list_title }}{% elsif p.title contains ': ' %}{% assign tp = p.title | split: ': ' %}{% assign rest = tp | slice: 1, 9 | join: ': ' %}Aksjeanalyse - {{ tp[0] }} - {{ rest | slice: 0 | upcase }}{{ rest | slice: 1, 300 }}{% else %}Aksjeanalyse - {{ p.title }}{% endif %}{% endcapture %}
+      <div class="row" role="row"><a class="co" role="cell" href="{{ p.url | relative_url }}">{{ ptitle | escape }}</a><span class="dim hide-s" role="cell">{% if p.includes %}{{ p.includes }}{% else %}Analyse{% endif %}</span><span class="dim" role="cell">{% if p.display_date %}{{ p.display_date }}{% else %}{% include dato.html d=p.date mode="short" %}{% endif %}{% if d1 != d2 %}<br><span class="upd">Oppdatert {% include dato.html d=upd mode="short" %}</span>{% endif %}</span></div>
       {% endfor %}
     </div>
   </div>
@@ -60,11 +60,11 @@ layout: default
 
 <section id="about" class="about">
   <div class="wrap">
-    <div class="head"><h2>About</h2></div>
-    <p>I am a finance MSc candidate at BI Norwegian Business School.</p>
-    <p>My background is in deal sourcing, financial modelling, accounting and audit. That shapes how I read companies: start with the numbers that are hardest to fake.</p>
+    <div class="head"><h2>Om meg</h2></div>
+    <p>Jeg tar en mastergrad i finans ved Handelshøyskolen BI.</p>
+    <p>Bakgrunnen min er innen å finne oppkjøpskandidater, finansiell modellering, regnskap og revisjon. Det former hvordan jeg leser selskaper: jeg starter med tallene som er vanskeligst å pynte på.</p>
     {% assign cv_pdf = site.static_files | where: "path", "/assets/work/CV.pdf" %}
-    <a class="more" href="{{ '/about/' | relative_url }}">More about me →</a>{% if cv_pdf.size > 0 %} &nbsp;&nbsp; <a class="more" href="{{ '/assets/work/CV.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF) ↓</a>{% endif %}
+    <a class="more" href="{{ '/about/' | relative_url }}">Mer om meg →</a>{% if cv_pdf.size > 0 %} &nbsp;&nbsp; <a class="more" href="{{ '/assets/work/CV.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF) ↓</a>{% endif %}
   </div>
 </section>
 
