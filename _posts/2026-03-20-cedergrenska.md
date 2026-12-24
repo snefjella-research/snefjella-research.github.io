@@ -50,11 +50,11 @@ Hovedscenariet mitt gir en verdi på rundt **SEK 54** per aksje, om lag 50 % ove
 | Nedskrivning av goodwill | -50,3 | -22,1 | -32,4 | |
 | Nettoresultat uten goodwill-nedskrivning | 71,7 | 23,4 | 46,0 | 94,3 |
 | Resultat per aksje uten goodwill-nedskrivning (SEK) | 5,04 | 2,02 | 3,60 | 6,62 |
-| Kontantstrøm fra driften | 81,7 | 22,8 | 45,0 | 103,9 |
-| Netto gjeld (netto kontanter) | (38,2) | | 81,1 | |
+| Cashflow fra driften | 81,7 | 22,8 | 45,0 | 103,9 |
+| Netto gjeld (netto cash) | (38,2) | | 81,1 | |
 | Elever og barn (ved slutten av perioden) | 9 484 | 7 677 | 10 544 | |
 
-Regnskapsåret går fra juli til juni. Tallene for siste 12 måneder har jeg regnet ut selv. Kontantstrømmen fra driften er etter endringer i arbeidskapital.
+Regnskapsåret går fra juli til juni. Tallene for siste 12 måneder har jeg regnet ut selv. Cashflowen fra driften er etter endringer i arbeidskapital.
 
 **Selskapets egne mål:** salget skal vokse 10 til 15 % over tid, både organisk og gjennom oppkjøp. EBITA-marginen skal ligge på 6 til 8 %, netto gjeld skal være under 2 ganger EBITDA, og utbyttet kan være opptil en tredjedel av nettoresultatet uten goodwill-nedskrivning. For 2025/26 er prognosen en EBITA-margin på minst 7 %, hevet fra 6 % i februar.
 
@@ -74,7 +74,7 @@ To regnskapsforhold er viktige hvis du sammenligner Cedergrenska med andre børs
 
 **Leasing.** K3 regner skolebygg som vanlig husleie, inne i EBITA. AcadeMedia og andre som følger IFRS fører disse leieavtalene på balansen som leasinggjeld. Det gir høyere EBITDA og høyere netto gjeld. En EV/EBITA på 4 til 5 ganger etter K3 kan derfor ikke sammenlignes direkte med konkurrentenes tall etter IFRS. En del av rabatten er altså regnskap, og resten er politisk risiko.
 
-Kontantene er gode. Kontantstrømmen fra driften de siste 12 månedene var 76 % av EBITDA, men andre kvartal ble hjulpet av timingen på arbeidskapital. Investeringene er små, SEK 18 mill. de siste 12 månedene.
+Cashen er god. Cashflowen fra driften de siste 12 månedene var 76 % av EBITDA, men andre kvartal ble hjulpet av timingen på arbeidskapital. Investeringene er små, SEK 18 mill. de siste 12 månedene.
 
 ## Politikken
 
